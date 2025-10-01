@@ -1,0 +1,33 @@
+# Ignore archives and heavy files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Ignore large data files except our dataset
+*.csv
+!data/Dataset.csv
+
+# Ignore system junk
+.DS_Store
+Thumbs.db
+
+# Ignore Python cache & virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+.env.*
+
+# Ignore notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Ignore model weights if huge (keep joblib since small)
+*.h5
+*.pth
+*.pt
+*.onnx

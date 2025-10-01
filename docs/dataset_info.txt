@@ -1,0 +1,4 @@
+columns: Restaurant ID, Restaurant Name, Country Code, City, Address, Locality, Locality Verbose, Longitude, Latitude, Cuisines, Average Cost for two, Currency, Has Table booking, Has Online delivery, Is delivering now, Switch to order menu, Price range, Aggregate rating, Rating color, Rating text, Votes
+rows: around 9551
+file size: 2.2MB
+weird chars: saw some odd symbols and extra spaces in a few cells
